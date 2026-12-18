@@ -118,7 +118,7 @@ def get_japan_news():
         
         res = requests.get(rss_url, headers=HEADERS, timeout=12)
         # 修正處：確保這裡沒有全角空白，並使用 html.parser
-       soup = BeautifulSoup(res.content, "xml")
+        soup = BeautifulSoup(res.content, "xml")
         items = soup.find_all("item")
         
          for item in items:
