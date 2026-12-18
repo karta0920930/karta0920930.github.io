@@ -80,55 +80,76 @@ def get_taiwan_news():
 # =========================
 # 3. 爬取日本新聞 (Google News RSS) - 增強過濾版
 # =========================
+
 def get_japan_news():
-    print("🔎 正在從專業媒體 (新日本保險新聞等) 獲取情報...")
+    print("🔎 正在抓取日本保險新聞...")
     articles = []
-    
-    # 擴展專業關鍵字清單
-    JP_TARGETS = ["保険", "生保", "損保", "アクチュアリー", "料率", "自動運転", "気候変動", "自賠責"]
-    
-    # --- 來源 1: 新日本保険新聞 ---
+
+    JP_TARGETS = [
+        "保険", "生保", "損保",
+        "アクチュアリー", "料率",
+        "自動運転", "気候変動", "自賠責"
+    ]
+
+    # 來源 1：新日本保険新聞
     try:
-        url = "https://www.shinnichi.com/"
-        res = requests.get(url, headers=HEADERS, timeout=12)
-        res.encoding = res.apparent_encoding 
-        soup = BeautifulSoup(res.content, "xml")
-        
-        for a_tag in soup.find_all("a"):
+        from urllib.parse import urljoin
+
+        base_url = "https://www.shinnichi.com/"
+        res = requests.get(
+            base_url, headers=HEADERS, timeout=15
+        )
+        res.raise_for_status()
+        res.encoding = res.apparent_encoding
+
+        soup = BeautifulSoup(res.text, "html.parser")
+
+        for a_tag in soup.find_all("a", href=True):
             title = a_tag.get_text(strip=True)
-            href = a_tag.get("href", "")
-            
-            if len(title) > 10 and any(kw in title for kw in JP_TARGETS):
-                link = href if href.startswith("http") else "https://www.shinnichi.com" + href
-                if not any(a['link'] == link for a in articles):
+            href = a_tag.get("href", "").strip()
+            link = urljoin(base_url, href)
+
+            if (
+                len(title) > 10
+                and any(kw in title for kw in JP_TARGETS)
+                and link.startswith(("https://", "http://"))
+            ):
+                if not any(a["link"] == link for a in articles):
                     articles.append({
                         "title": title,
                         "link": link,
                         "date": TODAY_STR,
                         "source": "新日本保険新聞"
                     })
-            if len(articles) >= 6: break
+
+            if len(articles) >= 6:
+                break
+
     except Exception as e:
         print(f"❌ 新日本保険新聞抓取失敗: {e}")
 
-    
-    # --- 來源 2: Google News RSS ---
+    # 來源 2：Google News RSS
     try:
+        from urllib.parse import quote
+
         query = "(保険 OR 損保 OR 自賠責) -site:nikkei.com"
+
         rss_url = (
-            "https://news.google.com/rss/search"
-            f"?q={query}&hl=ja&gl=JP&ceid=JP%3Aja"
+            "https://news.google.com/rss/search?q="
+            + quote(query)
+            + "&hl=ja&gl=JP&ceid=JP:ja"
         )
 
         res = requests.get(
-            rss_url,
-            headers=HEADERS,
-            timeout=12
+            rss_url, headers=HEADERS, timeout=15
         )
         res.raise_for_status()
 
+        # 使用 XML 解析器
         soup = BeautifulSoup(res.content, "xml")
         items = soup.find_all("item")
+
+        print(f"Google News RSS 找到 {len(items)} 則")
 
         for item in items:
             title_tag = item.find("title")
@@ -140,24 +161,32 @@ def get_japan_news():
             title_text = title_tag.get_text(strip=True)
             link_text = link_tag.get_text(strip=True)
 
-            if not link_text.startswith(("http://", "https://")):
-                print(f"⚠️ 跳過無效網址: {title_text}")
+            print(f"新聞網址: {link_text[:150]}")
+
+            # 只接受完整 HTTP / HTTPS 網址
+            if not link_text.startswith(
+                ("https://", "http://")
+            ):
+                print(f"⚠️ 無效網址，跳過: {title_text}")
                 continue
 
-            clean_title = title_text.rsplit(" - ", 1)[0]
+            parts = title_text.rsplit(" - ", 1)
+            clean_title = parts[0]
             source_name = (
-                title_text.rsplit(" - ", 1)[-1]
-                if " - " in title_text
+                parts[1] if len(parts) > 1
                 else "日本新聞"
             )
 
             if any(kw in clean_title for kw in JP_TARGETS):
-                articles.append({
-                    "title": clean_title,
-                    "link": link_text,
-                    "date": TODAY_STR,
-                    "source": source_name
-                })
+                if not any(
+                    a["link"] == link_text for a in articles
+                ):
+                    articles.append({
+                        "title": clean_title,
+                        "link": link_text,
+                        "date": TODAY_STR,
+                        "source": source_name
+                    })
 
             if len(articles) >= 12:
                 break
@@ -165,9 +194,9 @@ def get_japan_news():
     except Exception as e:
         print(f"❌ Google News RSS 抓取失敗: {e}")
 
-
-    print(f"✅ 日本新聞篩選完成，共找到 {len(articles)} 則。")
+    print(f"✅ 日本新聞共 {len(articles)} 則")
     return articles
+
 
 # =========================
 # 4. 論文監測
