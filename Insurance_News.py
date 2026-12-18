@@ -111,29 +111,37 @@ def get_japan_news():
     except Exception as e:
         print(f"❌ 新日本保険新聞抓取失敗: {e}")
 
+    
     # --- 來源 2: Google News RSS ---
     try:
         query = "(保険 OR 損保 OR 自賠責) -site:nikkei.com"
-        rss_url = f"https://news.google.com/rss/search?q={query}&hl=ja&gl=JP&ceid=JP%3Aja"
-        
-        res = requests.get(rss_url, headers=HEADERS, timeout=12)
-        # 修正處：確保這裡沒有全角空白，並使用 html.parser
+        rss_url = (
+            "https://news.google.com/rss/search"
+            f"?q={query}&hl=ja&gl=JP&ceid=JP%3Aja"
+        )
+
+        res = requests.get(
+            rss_url,
+            headers=HEADERS,
+            timeout=12
+        )
+        res.raise_for_status()
+
         soup = BeautifulSoup(res.content, "xml")
         items = soup.find_all("item")
-        
-         for item in items:
+
+        for item in items:
             title_tag = item.find("title")
             link_tag = item.find("link")
 
-            if not title_tag or not link_tag:
+            if title_tag is None or link_tag is None:
                 continue
 
             title_text = title_tag.get_text(strip=True)
             link_text = link_tag.get_text(strip=True)
 
-            # 防止無效網址被儲存
-            if not link_text.startswith(("https://", "http://")):
-                print(f"⚠️ 跳過無效日本新聞連結: {title_text}")
+            if not link_text.startswith(("http://", "https://")):
+                print(f"⚠️ 跳過無效網址: {title_text}")
                 continue
 
             clean_title = title_text.rsplit(" - ", 1)[0]
@@ -156,6 +164,7 @@ def get_japan_news():
 
     except Exception as e:
         print(f"❌ Google News RSS 抓取失敗: {e}")
+
 
     print(f"✅ 日本新聞篩選完成，共找到 {len(articles)} 則。")
     return articles
