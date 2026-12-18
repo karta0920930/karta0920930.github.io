@@ -198,12 +198,13 @@
                 }
 
                 // 分類邏輯：根據 source 或是日文字元判斷
-                const japanNews = data.filter(item => 
-                    item.source === "日本業界動態" || /[ぁ-んァ-ン]/.test(item.title)
+                const taiwanNews = data.filter(item =>
+                    item.source === "台灣新聞"
                 );
-                
-                const taiwanNews = data.filter(item => 
-                    item.source === "台灣新聞" || (!item.source && !/[ぁ-んァ-ン]/.test(item.title))
+
+                const japanNews = data.filter(item =>
+                    item.source !== "台灣新聞" &&
+                    item.source !== "系統"
                 );
 
                 const renderGroup = (groupTitle, icon, newsItems) => {
