@@ -215,20 +215,54 @@
                     const list = document.createElement('ul');
                     list.className = 'news-list';
 
-                    newsItems.forEach(item => {
-                        const li = document.createElement('li');
-                        li.className = 'news-item';
-                        const tagText = item.source || "最新動態";
-                        
-                        li.innerHTML = `
-                            <span class="category-tag">${tagText}</span>
-                            <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="news-link">
-                                ${item.title}
-                            </a>
-                            <span class="news-date">${item.date}</span>
-                        `;
-                        list.appendChild(li);
-                    });
+                    
+newsItems.forEach(item => {
+    const li = document.createElement('li');
+    li.className = 'news-item';
+
+    const tag = document.createElement('span');
+    tag.className = 'category-tag';
+    tag.textContent = item.source || "最新動態";
+
+    const title = document.createElement('a');
+    title.className = 'news-link';
+    title.textContent = item.title || "未命名新聞";
+
+    const rawLink = String(item.link || "").trim();
+    let validLink = "";
+
+    try {
+        const url = new URL(rawLink);
+
+        if (["http:", "https:"].includes(url.protocol)) {
+            validLink = url.href;
+        }
+    } catch (e) {
+        console.warn("無效新聞網址:", item.title, rawLink);
+    }
+
+    if (validLink) {
+        title.href = validLink;
+        title.target = "_blank";
+        title.rel = "noopener noreferrer";
+    } else {
+        title.removeAttribute("href");
+        title.style.color = "#94a3b8";
+        title.style.cursor = "not-allowed";
+        title.title = "原始新聞網址無效，暫時無法開啟";
+    }
+
+    const date = document.createElement('span');
+    date.className = 'news-date';
+    date.textContent = item.date || "";
+
+    li.appendChild(tag);
+    li.appendChild(title);
+    li.appendChild(date);
+
+    list.appendChild(li);
+});
+
 
                     groupWrapper.appendChild(list);
                     container.appendChild(groupWrapper);
