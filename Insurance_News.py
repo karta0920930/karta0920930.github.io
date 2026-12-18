@@ -92,7 +92,7 @@ def get_japan_news():
         url = "https://www.shinnichi.com/"
         res = requests.get(url, headers=HEADERS, timeout=12)
         res.encoding = res.apparent_encoding 
-        soup = BeautifulSoup(res.text, "html.parser")
+        soup = BeautifulSoup(res.content, "xml")
         
         for a_tag in soup.find_all("a"):
             title = a_tag.get_text(strip=True)
@@ -118,30 +118,42 @@ def get_japan_news():
         
         res = requests.get(rss_url, headers=HEADERS, timeout=12)
         # 修正處：確保這裡沒有全角空白，並使用 html.parser
-        soup = BeautifulSoup(res.content, "html.parser")
+       soup = BeautifulSoup(res.content, "xml")
         items = soup.find_all("item")
         
-        for item in items:
-            # 修正處：使用 find 確保在 html.parser 下也能正確抓取 XML 標籤
+         for item in items:
             title_tag = item.find("title")
             link_tag = item.find("link")
-            
-            if title_tag and link_tag:
-                title_text = title_tag.get_text()
-                link_text = link_tag.get_text()
-                
-                clean_title = title_text.split(" - ")[0]
-                source_name = title_text.split(" - ")[-1] if " - " in title_text else "日本新聞"
 
-                if any(kw in clean_title for kw in JP_TARGETS):
-                    articles.append({
-                        "title": clean_title,
-                        "link": link_text,
-                        "date": TODAY_STR,
-                        "source": source_name
-                    })
-            
-            if len(articles) >= 12: break
+            if not title_tag or not link_tag:
+                continue
+
+            title_text = title_tag.get_text(strip=True)
+            link_text = link_tag.get_text(strip=True)
+
+            # 防止無效網址被儲存
+            if not link_text.startswith(("https://", "http://")):
+                print(f"⚠️ 跳過無效日本新聞連結: {title_text}")
+                continue
+
+            clean_title = title_text.rsplit(" - ", 1)[0]
+            source_name = (
+                title_text.rsplit(" - ", 1)[-1]
+                if " - " in title_text
+                else "日本新聞"
+            )
+
+            if any(kw in clean_title for kw in JP_TARGETS):
+                articles.append({
+                    "title": clean_title,
+                    "link": link_text,
+                    "date": TODAY_STR,
+                    "source": source_name
+                })
+
+            if len(articles) >= 12:
+                break
+
     except Exception as e:
         print(f"❌ Google News RSS 抓取失敗: {e}")
 
@@ -167,7 +179,7 @@ def get_journal_papers():
         
         try:
             response = requests.get(rss_url, headers=HEADERS, timeout=15)
-            soup = BeautifulSoup(response.text, "html.parser")
+            soup = BeautifulSoup(response.content, "xml")
             items = soup.find_all("item")
 
             count = 0
