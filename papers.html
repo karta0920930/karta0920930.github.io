@@ -5,235 +5,107 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>學術研究監測 | Insurance Papers</title>
     <style>
-        /* 1. 基礎設定 - 與全站風格一致 */
-        body {
-            font-family: "Segoe UI", "Microsoft JhengHei", serif; /* 保持通用字體但標題可用襯線體 */
-            line-height: 1.8;
-            color: #334155;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 0 20px 40px;
-            background-color: #f8fafc;
-        }
-
-        /* 2. 統一導覽列 - 修正位置與大小一致性 */
-        nav {
-            display: flex;             
-            justify-content: center;   
-            align-items: center;       
-            gap: 15px;                 
-            padding: 20px 0;
-            background: white;
-            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
-            margin-bottom: 40px;
-            border-radius: 0 0 15px 15px;
-        }
-
-        nav a, nav strong {
-            text-decoration: none;
-            font-size: 16px;
-            color: #64748b;
-            padding: 8px 16px;
-            border-radius: 8px;
-            transition: all 0.3s;
-            font-weight: 600;
-            display: inline-block;
-            font-family: sans-serif; /* 導覽列強制用無襯線體，避免跳動 */
-        }
-
-        nav a:hover {
-            color: #0ea5e9;
-            background: #f0f9ff;
-        }
-
-        /* 標示「論文更新」為當前頁面 */
-        .current-page {
-            color: #0ea5e9;
-            background: #f0f9ff;
-        }
-
-        /* 3. 標題與頁首樣式 */
-        header {
-            text-align: center;
-            margin-bottom: 50px;
-        }
-
-        h1 {
-            color: #0f172a;
-            font-size: 2.2em;
-            border-bottom: 3px solid #0ea5e9;
-            display: inline-block;
-            padding-bottom: 10px;
-            margin-top: 40px;
-            font-family: "Times New Roman", serif;
-        }
-
-        h2 { 
-            border-left: 5px solid #0ea5e9; 
-            background: linear-gradient(90deg, #f0f9ff 0%, transparent 100%); 
-            padding: 12px 15px; 
-            margin-top: 45px; 
-            font-size: 1.4em;
-            color: #1e293b;
-            border-radius: 0 8px 8px 0;
-        }
-
-        /* 4. 論文卡片設計 */
-        .paper-card {
-            background: white;
-            padding: 25px;
-            margin-bottom: 20px;
-            border-radius: 12px;
-            border: 1px solid #f1f5f9;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
-        }
-
-        .paper-card:hover { 
-            border-left: 5px solid #0ea5e9; 
-            transform: translateX(5px);
-            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05);
-        }
-
-        .paper-title {
-            font-size: 1.15em;
-            color: #0369a1;
-            text-decoration: none;
-            font-weight: bold;
-            display: block;
-            margin-bottom: 10px;
-            line-height: 1.4;
-        }
-
-        .paper-title:hover {
-            color: #0ea5e9;
-            text-decoration: underline;
-        }
-
-        .paper-meta { 
-            font-size: 0.85em; 
-            color: #64748b; 
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .journal-tag {
-            background: #334155;
-            color: white;
-            padding: 2px 10px;
-            font-size: 0.8em;
-            border-radius: 4px;
-            font-weight: 500;
-        }
-
-        /* 5. 狀態顯示 */
-        #paper-list {
-            min-height: 300px;
-        }
-
-        footer {
-            text-align: center;
-            margin-top: 80px;
-            padding: 40px 0;
-            border-top: 1px solid #e2e8f0;
-            color: #94a3b8;
-            font-size: 0.85em;
-        }
-
-        @media (max-width: 600px) {
-            nav a, nav strong { padding: 8px 10px; font-size: 14px; }
-            h1 { font-size: 1.8em; }
-        }
+        body { font-family: "Segoe UI", "Microsoft JhengHei", serif; line-height: 1.8; color: #334155; background-color: #f8fafc; }
+        header { text-align: center; margin-bottom: 50px; }
+        h1 { color: #0f172a; font-size: 2.2em; border-bottom: 3px solid #0ea5e9; display: inline-block; padding-bottom: 10px; margin-top: 40px; font-family: "Times New Roman", serif; }
+        h2 { border-left: 5px solid #0ea5e9; background: linear-gradient(90deg, #f0f9ff 0%, transparent 100%); padding: 12px 15px; margin-top: 45px; font-size: 1.4em; color: #1e293b; border-radius: 0 8px 8px 0; }
+        .paper-card { background: white; padding: 25px; margin-bottom: 20px; border-radius: 12px; border: 1px solid #f1f5f9; transition: all 0.3s ease; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02); }
+        .paper-card:hover { border-left: 5px solid #0ea5e9; transform: translateX(5px); box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05); }
+        .paper-title { font-size: 1.15em; color: #0369a1; text-decoration: none; font-weight: bold; display: block; margin-bottom: 10px; line-height: 1.4; }
+        .paper-title:hover { color: #0ea5e9; text-decoration: underline; }
+        .paper-meta { font-size: 0.85em; color: #64748b; display: flex; align-items: center; gap: 12px; }
+        .journal-tag { background: #334155; color: white; padding: 2px 10px; font-size: 0.8em; border-radius: 4px; font-weight: 500; }
+        #paper-list { min-height: 300px; }
+        footer { text-align: center; margin-top: 80px; padding: 40px 0; border-top: 1px solid #e2e8f0; color: #94a3b8; font-size: 0.85em; }
+        @media (max-width: 600px) { h1 { font-size: 1.8em; } .paper-meta { flex-wrap: wrap; } }
     </style>
+    <link rel="stylesheet" href="site-nav.css">
 </head>
-<body>
-    <nav>
-        <a href="index.html">首頁 / 履歷</a>
-        <a href="insurance.html">Insurance News</a>
-        <a href="insuranceedu.html">保險知識</a>
-        <strong class="current-page">論文更新</strong>
-    </nav>
-
+<body class="legacy-shell">
+<nav class="site-nav" aria-label="主導覽">
+    <a href="index.html">首頁 / 履歷</a>
+    <a href="insurance.html">保險新聞</a>
+    <a href="insuranceedu.html">保險知識</a>
+    <a href="thoughts.html">個人想法</a>
+    <a href="papers.html" aria-current="page">論文更新</a>
+</nav>
+<main class="legacy-page">
     <header>
         <h1>Insurance Research Monitor</h1>
         <p>自動監測全球風險管理與保險精算之最新期刊論文</p>
     </header>
-
     <div id="paper-list">⌛ 正在讀取學術資料庫...</div>
-
-    <script>
-    async function loadPapers() {
-        const container = document.getElementById('paper-list');
-        try {
-            const response = await fetch('data/paper_data.json?t=' + Date.now());
-            if (!response.ok) throw new Error("找不到資料檔案");
-            
-            const papers = await response.json();
-            container.innerHTML = '';
-
-            const categories = {
-                "Life & Health Insurance (壽險與健康險)": ["life insurance", "mortality", "longevity", "health insurance", "annuity", "pension", "disability", "long-term care"],
-                "Property & Casualty Insurance (產險與責任險)": ["property", "casualty", "liability", "auto insurance", "catastrophe", "fire insurance", "reinsurance", "flood"],
-                "Actuarial Science & Math (精算科學與數學)": ["actuarial", "stochastic", "loss model", "ruin theory", "premium principle", "solvency", "credibility theory", "reserving"],
-                "Risk Management & Governance (風險管理與治理)": ["risk management", "enterprise risk", "erm", "hedging", "systemic risk", "operational risk", "derivatives", "capital requirement"],
-                "Economics of Insurance (保險經濟學)": ["adverse selection", "moral hazard", "asymmetric information", "insurance market", "regulation", "demand for insurance"],
-                "General Finance (一般金融與其他)": [] 
-            };
-
-            const groupedData = {};
-            for (const key in categories) { groupedData[key] = []; }
-
-            papers.forEach(p => {
-                const titleLower = p.title.toLowerCase();
-                let assigned = false;
-                for (const [catName, keywords] of Object.entries(categories)) {
-                    if (keywords.length > 0 && keywords.some(key => titleLower.includes(key))) {
-                        groupedData[catName].push(p);
-                        assigned = true;
-                        break; 
-                    }
+    <footer><p>&copy; 2026 學術監測系統 | 定期更新來自主要精算與保險期刊之研究</p></footer>
+</main>
+<script>
+async function loadPapers() {
+    const container = document.getElementById('paper-list');
+    try {
+        const response = await fetch('data/paper_data.json?t=' + Date.now());
+        if (!response.ok) throw new Error("找不到資料檔案");
+        const papers = await response.json();
+        container.innerHTML = '';
+        const categories = {
+            "Life & Health Insurance (壽險與健康險)": ["life insurance", "mortality", "longevity", "health insurance", "annuity", "pension", "disability", "long-term care"],
+            "Property & Casualty Insurance (產險與責任險)": ["property", "casualty", "liability", "auto insurance", "catastrophe", "fire insurance", "reinsurance", "flood"],
+            "Actuarial Science & Math (精算科學與數學)": ["actuarial", "stochastic", "loss model", "ruin theory", "premium principle", "solvency", "credibility theory", "reserving"],
+            "Risk Management & Governance (風險管理與治理)": ["risk management", "enterprise risk", "erm", "hedging", "systemic risk", "operational risk", "derivatives", "capital requirement"],
+            "Economics of Insurance (保險經濟學)": ["adverse selection", "moral hazard", "asymmetric information", "insurance market", "regulation", "demand for insurance"],
+            "General Finance (一般金融與其他)": []
+        };
+        const groupedData = {};
+        for (const key in categories) groupedData[key] = [];
+        papers.forEach(p => {
+            const titleLower = String(p.title || "").toLowerCase();
+            let assigned = false;
+            for (const [catName, keywords] of Object.entries(categories)) {
+                if (keywords.length > 0 && keywords.some(key => titleLower.includes(key))) {
+                    groupedData[catName].push(p); assigned = true; break;
                 }
-                if (!assigned) { groupedData["General Finance (一般金融與其他)"].push(p); }
-            });
-
-            let hasData = false;
-            for (const [catName, catPapers] of Object.entries(groupedData)) {
-                if (catPapers.length === 0) continue; 
-                hasData = true;
-
-                const header = document.createElement('h2');
-                header.innerHTML = `📘 ${catName}`;
-                container.appendChild(header);
-
-                catPapers.forEach(p => {
-                    const card = document.createElement('div');
-                    card.className = 'paper-card';
-                    card.innerHTML = `
-                        <a href="${p.link}" target="_blank" class="paper-title">
-                           ${p.title}
-                        </a>
-                        <div class="paper-meta">
-                            <span class="journal-tag">${p.journal}</span>
-                            <span>📅 ${p.date}</span>
-                        </div>
-                    `;
-                    container.appendChild(card);
-                });
             }
-
-            if (!hasData) { container.innerHTML = "目前尚無匹配分類的論文更新。"; }
-
-        } catch (e) {
-            console.error('Error:', e);
-            container.innerHTML = "⚠️ 無法讀取資料，請確認 <code>data/paper_data.json</code> 是否存在。";
+            if (!assigned) groupedData["General Finance (一般金融與其他)"].push(p);
+        });
+        let hasData = false;
+        for (const [catName, catPapers] of Object.entries(groupedData)) {
+            if (catPapers.length === 0) continue;
+            hasData = true;
+            const header = document.createElement('h2');
+            header.textContent = "📘 " + catName;
+            container.appendChild(header);
+            catPapers.forEach(p => {
+                const card = document.createElement('div');
+                card.className = 'paper-card';
+                const a = document.createElement('a');
+                a.className = 'paper-title';
+                a.textContent = p.title || "未命名論文";
+                try {
+                    const url = new URL(String(p.link || "").trim());
+                    if (["http:", "https:"].includes(url.protocol)) {
+                        a.href = url.href;
+                        a.target = "_blank";
+                        a.rel = "noopener noreferrer";
+                    }
+                } catch (e) {}
+                if (!a.hasAttribute("href")) { a.title = "原始論文網址無效"; a.style.color = "#94a3b8"; }
+                const meta = document.createElement('div');
+                meta.className = "paper-meta";
+                const journal = document.createElement('span');
+                journal.className = "journal-tag";
+                journal.textContent = p.journal || "期刊";
+                const date = document.createElement('span');
+                date.textContent = "📅 " + (p.date || "");
+                meta.append(journal, date);
+                card.append(a, meta);
+                container.appendChild(card);
+            });
         }
+        if (!hasData) container.innerHTML = "目前尚無匹配分類的論文更新。";
+    } catch (e) {
+        console.error('Error:', e);
+        container.innerHTML = "⚠️ 無法讀取資料，請確認 <code>data/paper_data.json</code> 是否存在。";
     }
-    loadPapers();
-    </script>
-
-    <footer>
-        <p>&copy; 2026 學術監測系統 | 定期更新來自主要精算與保險期刊之研究</p>
-    </footer>
+}
+loadPapers();
+</script>
 </body>
 </html>

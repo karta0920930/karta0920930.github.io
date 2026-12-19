@@ -60,11 +60,17 @@ footer{color:#51676c}
 [hidden]{display:none!important}
 @media(max-width:760px){.hero,.cols{grid-template-columns:1fr;gap:22px}.hero{padding:28px 0}nav{gap:12px}.tabs a{padding:8px 13px}body{font-size:16px}table{font-size:14px}#dots{gap:4px}section{padding:32px 0}}
 </style>
+<link rel="stylesheet" href="site-nav.css">
 </head>
 <body>
-<header><a class="logo" href="#lab">Rhapsodia</a><nav><a href="index.html">首頁 / 履歷</a><a href="insurance.html">保險新聞</a><a href="papers.html">論文更新</a></nav></header>
+<nav class="site-nav" aria-label="主導覽">
+    <a href="index.html">首頁 / 履歷</a>
+    <a href="insurance.html">保險新聞</a>
+    <a href="insuranceedu.html" aria-current="page">保險知識</a>
+    <a href="thoughts.html">個人想法</a>
+    <a href="papers.html">論文更新</a>
+</nav>
 <main>
-<div class="tabs"><a id="labTab" href="#lab">保險知識</a><a id="noteTab" href="#notes">個人想法</a></div>
 <div id="lesson">
 <div class="hero">
 <div>
@@ -130,14 +136,13 @@ footer{color:#51676c}
 <details><summary>如果我不在了，誰還需要這份收入？</summary><p>列出家人每年仰賴你負擔的支出、需要幾年、還有多少債務，再扣除可用資產、其他收入與既有身故給付。若沒有扶養責任，也沒有需要他人承擔的支出，可以先檢查自己的長期照護與收入中斷風險。</p></details>
 <details><summary>我可以自己修車，但如果傷到別人呢？</summary><p>把自己的車損和對他人的賠償責任分開估。先了解所在地的法定要求，再比較責任保障的對象、每人及每次事故限額。能自己負擔的小損失，可進一步比較提高自負額能省下多少保費。</p></details>
 <p style="margin-top:24px">如果現有資源已足夠，保留現金、降低事故機率或暫不加保，都可以是這次盤點的結論。</p>
-<a class="cta" href="#notes">閱讀我的個人想法 →</a>
+<a class="cta" href="thoughts.html">閱讀我的個人想法 →</a>
 </section>
 <details><summary>延伸閱讀與模型依據</summary>
 <p><a href="https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/30de72ba97b788add155104f2ee49266_MIT14_13S20_lec7_8.pdf">MIT｜風險偏好與期望效用</a><br>
 <a href="https://www.optionseducation.org/strategies/all-strategies/protective-put-married-put">Options Industry Council｜保護性賣權</a><br>
 <a href="https://www.jili.or.jp/lifeplan/lifesecurity/1218.html">日本生命保険文化センター｜保障缺口計算範例</a>（借用計算思路，台日制度與給付須分開查核）</p></details>
 </div>
-<div id="journal" class="read" hidden></div>
 </main>
 <footer>Rhapsodia　／　保險與生活<br>本站提供教育試算與個人評論，沒有投保或詢價功能。試算資料只在本頁運算，重新整理即清除。個別權益請查閱實際契約與所在地制度。</footer>
 <script>
@@ -171,59 +176,16 @@ function cash(){
  el('gap').innerHTML='<h3>停工 '+m+' 個月</h3>'+[['平常每月收支餘額',pay-cost],['停工期間總支出',need],['扣除給付和現金後尚缺',short],['需賣出的投資（跌後市值）',sell],['賣出後仍缺',short-sell]].map(([label,n])=>'<div class="row"><span>'+label+'</span><b>'+fmt(n)+' 元</b></div>').join('')+'<div class="call">'+(short>sell?'即使用完可變現資產仍有缺口。請先確認給付資格、金額與入帳時間。':short?'資金足夠，但要動用投資。這會讓哪個生活目標延期？':'現金與給付足以應付這次情境。你願意動用這筆存款嗎？')+'</div>';
 }
 el('fields').oninput=cash;cash();
-// 新增文章：複製下方一整個 { ... }, 放在陣列最前面，改用不重複的英文 id。
-// 每個段落用雙引號包住，段落之間用半形逗號隔開。內文可使用中文「」。
-const posts=[
-{
- id:"premium", category:"保險經濟學", title:"一年沒理賠，我會怎麼檢討這張保單？",
- lead:"假如去年真的出事，我有把握拿到自己以為能領的錢嗎？",
- paragraphs:[
- "我會先把去年的理賠紀錄蓋起來。想像回到投保那天，當時我知道的事情有多少？如果一切平安，我願意花多少錢，換取不用在低點賣掉投資的機會？",
- "接著我會找一張紙，寫下最怕發生的事。例如，手受傷三個月不能工作，但只有第一天去急診。如果我當初擔心的是房租，買到的保障卻只按住院天數計算，我就得重新看一次條款。即使保費很低，也可能沒處理到我原先的擔心。",
- "最後我會問，這一年我的存款、工作和家人有沒有改變？去年需要轉出去的風險，今年也許已經能自己留下一部分。這比拿今年領到的錢除以保費，更能幫我決定明年怎麼做。"
- ],question:"你上次買保險時，最想保住的是哪一筆支出？"
-},
-{
- id:"disclosure",category:"台日觀察",title:"看過淹水地圖之後，投保率一定要上升嗎？",
- lead:"我想用一個假設，討論怎麼判斷風險資訊有沒有幫上忙。",
- paragraphs:[
- "想像兩戶人家住在同一條街。一戶在一樓開店，貨物都放地面。另一戶住在高樓，卻把唯一的交通工具停在地下室。即使地圖給他們相同的淹水深度，兩戶真正擔心的損失也可能完全不同。",
- "假設公布資訊之後，高風險區的投保率從 80% 降到 78%，低風險區從 50% 降到 40%。兩邊都在下降，差距卻擴大了 8 個百分點。單看這些假設數字，無法說是揭露促使高風險住戶加保，也看不出誰續保、誰退出。",
- "如果要比較台灣與日本，我會先問兩地問卷說的『有保』指的是房屋、家財，還是車輛？接下來才問，看到地圖後，哪些人改了放貨位置、加裝防水設備，或重新確認保障範圍？我希望把這些行動也算進風險教育的成果。"
- ],question:"如果地圖顯示住家附近可能淹水，你第一個會移動什麼？"
-},
-{
- id:"prevention",category:"事故預防",title:"如果保險能讓事故變少，我們會怎麼評價它？",
- lead:"一次成功避免的事故，不會出現在你的理賠紀錄裡。",
- paragraphs:[
- "假設兩個車隊今年的賠款都少了兩成。第一個車隊改造了容易碰撞的倒車動線，第二個車隊提高了自負額。從保險公司帳上看，兩者都少付了錢。從駕駛和行人的角度看，這兩件事的意義可能差很遠。",
- "我想多看三個數字。每十萬公里發生幾次碰撞？有多少人受傷？車主自己付掉多少？還要看看行駛路線、車種和通報方式有沒有改變，才能判斷事故是否真的變少。",
- "如果有一天我能參與設計一份保險，我會希望投保人也看得懂風險為什麼改變，知道哪些措施值得嘗試。即使最後沒有提出理賠，他也能指出生活中有哪一處變得更安全。"
- ],question:"你希望保險公司在事故前提供哪一種協助？"
-},
-];
-function route(){
- const key=location.hash.slice(1),post=posts.find(x=>key==='notes/'+x.id),notes=key==='notes'||!!post;
- el('lesson').hidden=notes;
- const box=el('journal');box.hidden=!notes;box.replaceChildren();
- el('labTab').toggleAttribute('aria-current',!notes);el('noteTab').toggleAttribute('aria-current',notes);
- document.title=(post?post.title:notes?'個人想法':'風險練習室')+'｜Rhapsodia';
- function add(tag,str,cls='',parent=box){const e=document.createElement(tag);e.textContent=str;e.className=cls;parent.append(e);return e}
- if(post){
- add('a','← 所有想法').href='#notes';
- const a=add('article','');add('div','個人觀點　／　'+post.category,'meta',a);add('h1',post.title,'',a);add('p',post.lead,'call',a);
- post.paragraphs.forEach(p=>add('p',p,'',a));add('h3',post.question,'',a);
- add('small','本文為個人思考，舉例情境均屬假設，不代表任何機構立場。','',a);
- const share=add('button','複製文章連結');
- share.onclick=async()=>{try{if(location.protocol==='file:')throw Error();await navigator.clipboard.writeText(location.href);share.textContent='已複製網址'}catch{share.textContent=location.protocol==='file:'?'上傳網站後即可分享此網址':'請複製瀏覽器網址列的連結'}};
- add('p','');add('a','回到風險練習室 →').href='#lab'
- }else if(notes){
- add('div','RHAPSODIA　／　觀點隨筆','meta');add('h1','我的保險筆記');
- add('p','從台灣到日本，我一直想知道，保險能不能在事故發生之前就幫上忙？這裡記錄我對風險、資訊和保險設計的想法，也留下尚未找到答案的問題。');
- for(const x of posts){const a=add('a','','entry');a.href='#notes/'+x.id;add('div',x.category,'meta',a);add('h2',x.title,'',a);add('p',x.lead,'',a);add('em','閱讀全文 →','',a)}
- }
- window.scrollTo(0,0)
+
+// 舊的文章分享連結也會導向新網址。
+function redirectLegacyNotes() {
+    const slug = location.hash.slice(1);
+    const old = {"notes/premium":"articles/premium/","notes/disclosure":"articles/disclosure/","notes/prevention":"articles/prevention/"};
+    if (slug === "notes" || slug.startsWith("notes/")) {
+        location.replace(Object.prototype.hasOwnProperty.call(old, slug) ? old[slug] : "thoughts.html");
+    }
 }
-window.addEventListener('hashchange',route);route();
+window.addEventListener("hashchange", redirectLegacyNotes);
+redirectLegacyNotes();
 </script>
 </body></html>

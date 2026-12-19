@@ -1,0 +1,3 @@
+# 原先誤上傳的資料夾留作備份，不參與新網站的建置。
+exclude:
+  - rhapsodia-blog-update

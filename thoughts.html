@@ -1,0 +1,19 @@
+---
+layout: rhapsodia-note
+title: "我的保險筆記"
+---
+<div class="meta">RHAPSODIA　／　觀點隨筆</div>
+<h1>我的保險筆記</h1>
+<p>從台灣到日本，我一直想知道，保險能不能在事故發生之前就幫上忙？這裡記錄對風險、資訊和保險設計的想法，也留下尚未找到答案的問題。</p>
+
+{% assign notes = site.posts | where: "note", true %}
+{% for post in notes %}
+<a class="entry" href="{{ post.url | relative_url }}">
+<div class="meta">{{ post.topic | escape }}{% if post.example %}　／　示範文章{% else %}　／　{{ post.date | date: "%Y/%m/%d" }}{% endif %}</div>
+<h2>{{ post.title | escape }}</h2>
+{% if post.summary %}<p>{{ post.summary | escape }}</p>{% endif %}
+<em>閱讀全文 →</em>
+</a>
+{% else %}
+<p>目前還沒有文章。</p>
+{% endfor %}
