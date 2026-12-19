@@ -17,17 +17,13 @@
         }
 
         /* 2. 導覽列 - 修正位置不一樣與大小不一的問題 */
-        nav {
-            display: flex;             /* 讓連結排成一排 */
-            justify-content: center;   /* 居中對齊 */
-            align-items: center;       /* 垂直對齊 */
-            gap: 15px;                 /* 連結間距 */
-            padding: 20px 0;
-            background: white;
-            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
-            margin-bottom: 40px;
-            border-radius: 0 0 15px 15px;
-        }
+        <nav>
+            <strong class="current-page">首頁 / 履歷</strong>
+            <a href="insurance.html">保險新聞</a>
+            <a href="insuranceedu.html#lab">保險知識</a>
+            <a href="insuranceedu.html#notes">個人想法</a>
+            <a href="papers.html">論文更新</a>
+        </nav>
 
         nav a, nav strong {
             text-decoration: none;
