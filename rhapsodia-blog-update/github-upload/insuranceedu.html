@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>風險練習室｜Rhapsodia</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172f36;--teal:#006458;--red:#ab4427;--line:#d6ded7;--paper:#faf9f3}
+body{margin:0;font:17px/1.85 "Segoe UI","Microsoft JhengHei",sans-serif;color:var(--ink);background:var(--paper)}
+header,main,footer{width:min(1100px,91%);margin:auto}
+header,nav,.row,.tabs{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding:20px 0}
+a{color:var(--teal);text-underline-offset:5px}
+header a,.tabs a,.cta{text-decoration:none}
+.logo{font:bold 27px Georgia;color:var(--ink);letter-spacing:-1px}
+.logo:before{content:"◒";color:var(--red);margin-right:9px}
+nav,small,footer,.meta{font-size:14px}
+.tabs{justify-content:flex-start;margin:24px 0 6px;gap:6px}
+.tabs a,button,.cta{border:1px solid var(--line);border-radius:32px;padding:9px 18px;font-weight:600;line-height:1.5;font-family:inherit;font-size:15px;cursor:pointer;color:var(--teal);background:transparent}
+.tabs [aria-current],button:hover,.cta{background:var(--teal);color:white;border-color:var(--teal)}
+.cta{display:inline-block;margin:10px 0}
+.hero,.cols{display:grid;grid-template-columns:1.1fr 1fr;gap:5%;align-items:center;padding:42px 0 58px}
+h1,h2,h3,p{margin:0 0 18px}
+h1,h2,h3{line-height:1.4}
+h1{font-size:clamp(35px,4.15vw,54px);letter-spacing:-.04em}
+h2{font-size:clamp(25px,3vw,34px)}
+h3{font-size:21px}
+em{font-style:normal;color:var(--teal)}
+.meta{font-weight:bold;color:var(--red);letter-spacing:.1em;margin-bottom:14px}
+.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,34px)}
+.dark{background:#123c40;color:white;border:none}
+.dark small{color:#ddede5}
+#dots{display:grid;grid-template-columns:repeat(20,1fr);gap:6px;margin:28px 0}
+#dots i{aspect-ratio:1;border-radius:100%;background:#94d6bd}
+#dots i.bad{background:#ff9367;border-radius:18%}
+.dark strong{font:38px Georgia;color:#ffc29f}
+section,article,footer{padding:42px 0;border-top:1px solid var(--line)}
+.cols{align-items:start;padding:12px 0;gap:24px}
+label{display:block;margin:12px 0}
+output{float:right;font-weight:700;color:var(--teal)}
+input[type=range]{display:block;width:100%;accent-color:var(--teal);height:24px;cursor:pointer}
+input[type=number]{display:block;width:100%;font:inherit;padding:5px 10px;border:1px solid #98afa8;border-radius:8px}
+table{width:100%;text-align:right;border-collapse:collapse;margin-bottom:20px;font-size:16px;font-variant-numeric:tabular-nums}
+th,td{padding:11px 3px;border-bottom:1px solid var(--line)}
+tr>*:first-child{text-align:left}
+td:last-child{color:var(--teal);font-weight:bold}
+.call{background:#e2f0e9;border-radius:12px;padding:18px;margin:18px 0}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:bold;color:var(--teal)}
+details p{margin:14px 0 0}
+.read{max-width:760px;margin:42px auto}
+.read p{line-height:2}
+.read h1{font-size:clamp(32px,4vw,46px)}
+.read a{overflow-wrap:anywhere}
+.entry{display:block;padding:26px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.entry:hover h2{text-decoration:underline}
+.entry h2{font-size:25px;margin:4px 0}
+footer{color:#51676c}
+[hidden]{display:none!important}
+@media(max-width:760px){.hero,.cols{grid-template-columns:1fr;gap:22px}.hero{padding:28px 0}nav{gap:12px}.tabs a{padding:8px 13px}body{font-size:16px}table{font-size:14px}#dots{gap:4px}section{padding:32px 0}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#lab">Rhapsodia</a><nav><a href="index.html">首頁 / 履歷</a><a href="insurance.html">保險新聞</a><a href="papers.html">論文更新</a></nav></header>
+<main>
+<div class="tabs"><a id="labTab" href="#lab" aria-current="page">保險知識</a><a id="noteTab" href="thoughts.html">個人想法</a></div>
+<div id="lesson">
+<div class="hero">
+<div>
+<div class="meta">01　／　風險練習室</div>
+<h1>今年沒領到理賠，<br><em>保費就白繳了嗎？</em></h1>
+<p>假設你存了 100 萬元，準備拿來付頭期款。今年有 2% 的機會遇到一場事故，得自付 50 萬元。如果花 12,000 元就能把這筆損失全額轉出去，你會怎麼選？</p>
+<div class="row" style="justify-content:flex-start;gap:10px"><button class="cta" id="buy">我願意付</button><button id="keep">我自己承擔</button></div>
+<small>先憑直覺選，再看看改變條件後，你會不會改變主意。</small>
+</div>
+<div class="panel dark">
+<div class="row"><b>同一年的 100 種可能</b><small>情境示意</small></div>
+<div id="dots" aria-hidden="true"></div>
+<div class="row"><small>●　98 種平安度過</small><small style="color:#ffbd99">■　2 種發生事故</small></div>
+<hr style="border:0;border-top:1px solid #517075;margin:22px 0">
+<small>在發生事故的情境，若沒有投保</small>
+<div><strong>50 萬元</strong>　剩餘資產</div>
+<small>以上是教學假設，並非實際事故率或保單報價。</small>
+</div>
+</div>
+<section id="experiment">
+<div class="meta">02　／　投資組合裡的避險成本</div>
+<h2>先看最差會剩多少，再看平均能留多少。</h2>
+<p id="choice">想像你的投資帳戶裡有兩種方案。兩者年初資產相同，差別只在誰負擔事故損失。試著把保費從 12,000 元調高到 20,000 元。</p>
+<div class="cols">
+<div class="panel">
+<div class="row"><b>改變這一年的條件</b><button id="reset">回到原例</button></div>
+<label>年初資產 <output id="ow"></output><input id="w" type="range" min="60" max="500" value="100" step="10"></label>
+<label>事故損失 <output id="ol"></output><input id="l" type="range" min="5" max="55" value="50" step="5"></label>
+<label>事故機率 <output id="op"></output><input id="p" type="range" min="1" max="10" value="2"></label>
+<label>全年保費 <output id="oc"></output><input id="c" type="range" min="0" max="80000" value="12000" step="500"></label>
+<small>以新台幣計算。假設一年最多發生一次約定事故，投保後全額賠付。暫不計投資收益、稅費及給付時差，各項條件可獨立調整。</small>
+</div>
+<div class="panel" aria-live="polite">
+<h3>年底帳戶餘額</h3>
+<table><thead><tr><th>情境（元）</th><th>自己承擔</th><th>全額投保</th></tr></thead><tbody id="rows"></tbody></table>
+<div id="trade"></div><div class="call" id="utility"></div>
+<small>對數效用只是其中一種偏好假設。試著將年初資產調到 500 萬元，觀察同一張保單的價值如何改變。</small>
+</div>
+</div>
+<details><summary>為什麼平均少了錢，還可能願意投保？</summary>
+<p>拿出一萬元去旅行，和拿出最後一萬元付房租，對生活的影響可能差很多。當財富較少時，每一元可能更重要。期望效用把這個想法放進不同情境，再用機率加權。</p>
+<p>用 W 表示資產、L 表示損失、p 表示事故機率。假設效用為 ln(W)，自行承擔風險的確定等值 CE = exp[(1−p) × ln(W) + p × ln(W−L)]。也就是在這個模型中，一定拿到 CE，和接受原本的不確定結果一樣有吸引力。全額保障的最高願付保費為 W−CE。</p>
+<p>若你只重視平均金額，最高願付保費則是 p × L。兩者的差距反映模型中消除不確定性的價值。這裡沒有測量你的真實偏好。</p></details>
+<details><summary>跟股票的保護性賣權有什麼關係？</summary>
+<p>持有股票再買入賣權，到期股價低於履約價時，賣權的價值能抵銷部分或全部下跌損失。股價上漲時仍要付權利金。回頭看股價沒跌，無法單憑這個結果判定當初避險是否值得。</p>
+<p>損害保險也能改變壞情境下的財務結果，但觸發給付的是契約約定的事故。假設損失 50 萬、自負額 10 萬、給付上限 30 萬，按「先扣自負額，再套用上限」計算，只能領 30 萬，自己仍負擔 20 萬及保費。定額給付型保障另有約定，不適用這個公式。</p></details>
+</section>
+<section>
+<div class="meta">03　／　回到你的薪水與投資</div>
+<h2>如果半年沒薪水，你要賣掉多少 ETF？</h2>
+<p>假設因病停工，先把每月收入扣掉必要開支，看看平常能存多少。再算一次，停工期間需要動用哪些錢。</p>
+<div class="cols">
+<div id="fields" class="panel"><b>我的收支與資產（元）</b></div>
+<div aria-live="polite"><div id="gap" class="panel"></div>
+<p class="call">試試把停工月數改成 2 個月，再改成 12 個月。哪一次開始需要賣出投資？若剛好遇到股市下跌，還能應付嗎？</p>
+<small>此題獨立於上方事故模型。假設停工期間薪水歸零，給付及資產可及時動用，沒有借款或其他收入。請避免重複計入已扣除的補助。缺口不能直接當成應買保額。</small></div>
+</div>
+</section>
+<section>
+<div class="meta">04　／　投保前帶走三個問題</div>
+<h2>你想保住的是哪一筆錢？</h2>
+<details open><summary>我的醫療費有著落，生活費呢？</summary><p>先盤點健保後仍需自付的費用，再查病假薪資、社會保險、公司團保與個人保單。醫療費用、確診一次金和工作能力受損的給付條件可能不同。請找出條款中「怎樣算符合資格」和「何時能領到」的原文。</p></details>
+<details><summary>如果我不在了，誰還需要這份收入？</summary><p>列出家人每年仰賴你負擔的支出、需要幾年、還有多少債務，再扣除可用資產、其他收入與既有身故給付。若沒有扶養責任，也沒有需要他人承擔的支出，可以先檢查自己的長期照護與收入中斷風險。</p></details>
+<details><summary>我可以自己修車，但如果傷到別人呢？</summary><p>把自己的車損和對他人的賠償責任分開估。先了解所在地的法定要求，再比較責任保障的對象、每人及每次事故限額。能自己負擔的小損失，可進一步比較提高自負額能省下多少保費。</p></details>
+<p style="margin-top:24px">如果現有資源已足夠，保留現金、降低事故機率或暫不加保，都可以是這次盤點的結論。</p>
+<a class="cta" href="thoughts.html">閱讀我的個人想法 →</a>
+</section>
+<details><summary>延伸閱讀與模型依據</summary>
+<p><a href="https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/30de72ba97b788add155104f2ee49266_MIT14_13S20_lec7_8.pdf">MIT｜風險偏好與期望效用</a><br>
+<a href="https://www.optionseducation.org/strategies/all-strategies/protective-put-married-put">Options Industry Council｜保護性賣權</a><br>
+<a href="https://www.jili.or.jp/lifeplan/lifesecurity/1218.html">日本生命保険文化センター｜保障缺口計算範例</a>（借用計算思路，台日制度與給付須分開查核）</p></details>
+</div>
+</main>
+<footer>Rhapsodia　／　保險與生活<br>本站提供教育試算與個人評論，沒有投保或詢價功能。試算資料只在本頁運算，重新整理即清除。個別權益請查閱實際契約與所在地制度。</footer>
+<script>
+const el=id=>document.getElementById(id);
+const fmt=x=>Math.round(x).toLocaleString('zh-TW');
+const val=id=>Number(el(id).value);
+el('dots').innerHTML='<i></i>'.repeat(98)+'<i class="bad"></i>'.repeat(2);
+function update(){
+ const W=val('w')*10000,L=val('l')*10000,p=val('p')/100,C=val('c'),B=W-C;
+ const max=W-Math.exp((1-p)*Math.log(W)+p*Math.log(W-L));
+ for(const [id,value] of Object.entries({ow:W/10000+' 萬元',ol:L/10000+' 萬元',op:val('p')+'%',oc:fmt(C)+' 元'}))el(id).textContent=value;
+ el('rows').innerHTML=[['平安 '+(100-val('p'))+'%',W],['事故 '+val('p')+'%',W-L],['平均餘額',W-p*L]].map(([label,n])=>'<tr><th>'+label+'</th><td>'+fmt(n)+'</td><td>'+fmt(B)+'</td></tr>').join('');
+ const d=Math.round(C-p*L);
+ el('trade').textContent='平均理賠為 '+fmt(p*L)+' 元。投保後，平均餘額'+(d===0?'持平':(d>0?'減少 ':'增加 ')+fmt(Math.abs(d))+' 元')+'，事故時的餘額則'+(L===C?'持平':(L>C?'增加 ':'減少 ')+fmt(Math.abs(L-C))+' 元')+'。';
+ el('utility').textContent='假設採用對數效用，這份保障最多值得付約 '+fmt(max)+' 元。以目前保費來看，模型下'+(Math.abs(C-max)<0.01?'兩者相當':C<max?'投保的期望效用較高':'自己承擔的期望效用較高')+'。';
+}
+for(const id of ['w','l','p','c'])el(id).oninput=update;
+function reset(){for(const id of ['w','l','p','c'])el(id).value=el(id).defaultValue;update()}
+el('reset').onclick=reset;
+for(const id of ['buy','keep'])el(id).onclick=()=>{
+ reset();el('choice').textContent='你原先選了「'+el(id).textContent+'」。如果保費變成 20,000 元，或你的存款變成 500 萬，你還會做同樣的選擇嗎？';
+ el('experiment').scrollIntoView()
+};
+update();
+const fields=[['每月實領收入',45000],['每月必要支出（含固定還款）',25000],['停工月數',6],['一次性自付醫療與照護費',150000],['可動用現金',100000],['可變現投資市值',200000],['期間可確認的給付總額',50000],['投資市值下跌幅度（%）',20]];
+el('fields').innerHTML+=fields.map(([name,n],i)=>'<label>'+name+'<input type="number" id="f'+i+'" min="'+(i===2?1:0)+'" max="'+(i===7?100:i===2?600:9999999999)+'" value="'+n+'"></label>').join('');
+function cash(){
+ if(document.querySelector('#fields input:invalid')||fields.some((_,i)=>el('f'+i).value==='')){el('gap').textContent='請填寫有效的整數金額，停工至少 1 個月，跌幅為 0 至 100%。';return}
+ const [pay,cost,m,medical,cash,stock,benefits,fall]=fields.map((_,i)=>val('f'+i));
+ const need=cost*m+medical,short=Math.max(0,need-benefits-cash),sell=Math.min(short,Math.round(stock*(100-fall)/100));
+ el('gap').innerHTML='<h3>停工 '+m+' 個月</h3>'+[['平常每月收支餘額',pay-cost],['停工期間總支出',need],['扣除給付和現金後尚缺',short],['需賣出的投資（跌後市值）',sell],['賣出後仍缺',short-sell]].map(([label,n])=>'<div class="row"><span>'+label+'</span><b>'+fmt(n)+' 元</b></div>').join('')+'<div class="call">'+(short>sell?'即使用完可變現資產仍有缺口。請先確認給付資格、金額與入帳時間。':short?'資金足夠，但要動用投資。這會讓哪個生活目標延期？':'現金與給付足以應付這次情境。你願意動用這筆存款嗎？')+'</div>';
+}
+el('fields').oninput=cash;cash();
+
+// 舊的文章分享連結也會導向新網址。
+function redirectLegacyNotes() {
+    const slug = location.hash.slice(1);
+    const old = {"notes/premium":"articles/premium/","notes/disclosure":"articles/disclosure/","notes/prevention":"articles/prevention/"};
+    if (slug === "notes" || slug.startsWith("notes/")) {
+        location.replace(Object.prototype.hasOwnProperty.call(old, slug) ? old[slug] : "thoughts.html");
+    }
+}
+window.addEventListener("hashchange", redirectLegacyNotes);
+redirectLegacyNotes();
+</script>
+</body></html>

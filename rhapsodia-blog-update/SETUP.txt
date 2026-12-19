@@ -1,0 +1,42 @@
+Rhapsodia 個人文章專區更新
+
+一、先查看 GitHub Repository 的 Settings → Pages。
+適用條件：Source 為 Deploy from a branch，Branch 為 main，Folder 為 /(root)，且根目錄沒有停用 Jekyll 的 .nojekyll。
+如果有 .nojekyll 或已選 GitHub Actions 作為 Pages 的發布來源，先確認目前部署方式，再使用本套件，避免影響原本網站。
+
+二、解壓縮後，將 github-upload 內的四個項目（兩個 HTML 檔、兩個資料夾）上傳到原本 repository 的根目錄。不要上傳 github-upload 外層資料夾。
+insuranceedu.html 是以先前提供的原始碼為基礎改造，保留兩個試算工具。如果你自己修改過教育頁面，先備份，並僅調整個人想法的連結 href="thoughts.html"。舊連結也可透過檔案底部的 redirectLegacyNotes 函式轉址。
+不需修改 Insurance_News.py 或任何新聞更新 workflow。
+根目錄 index.html 中的個人想法連結可改成 <a href="thoughts.html">個人想法</a>。
+
+三、以後新增文章
+在 repository 的 Add file → Create new file 中輸入：
+_posts/2026-12-19-my-first-note.md
+文章名稱的開頭日期要換成你發文當天的日期。文章內容範例：
+
+---
+layout: rhapsodia-note
+note: true
+title: "我的第一篇文章"
+topic: "保險經濟學"
+summary: "這裡放簡介"
+permalink: /articles/my-first-note/
+---
+
+## 我的想法
+
+第一段內容。
+
+第二段內容。
+
+**粗體重點。**
+
+寫完 Commit changes 即可，不用改文章列表，不用改 JavaScript。
+permalink 必須唯一。文章檔案由 Jekyll 自動轉成網頁。三篇先前的草稿保留「示範文章」標示，可自行修訂、移除 example: true 或刪除草稿。
+公開 repository 的文章原始碼也會是公開資訊，不要上傳私人資料或公司內部資料。
+
+四、查看預期網址
+https://karta0920930.github.io/thoughts.html
+https://karta0920930.github.io/articles/my-first-note/
+
+確認 GitHub Pages 建置成功後再訪問。Jekyll 尚未在本機環境實際執行，請以 Actions 的 Pages 建置結果為準。
