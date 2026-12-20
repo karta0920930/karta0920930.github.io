@@ -1,128 +1,62 @@
 [
     {
-        "title": "軍友保險公司敬軍團歲末年終　慰勞台南地區部隊",
-        "link": "https://tw.news.yahoo.com/%E8%BB%8D%E5%8F%8B%E4%BF%9D%E9%9A%AA%E5%85%AC%E5%8F%B8%E6%95%AC%E8%BB%8D%E5%9C%98%E6%AD%B2%E6%9C%AB%E5%B9%B4%E7%B5%82-%E6%85%B0%E5%8B%9E%E5%8F%B0%E5%8D%97%E5%9C%B0%E5%8D%80%E9%83%A8%E9%9A%8A-144900719.html",
-        "date": "2026-12-19",
+        "title": "美保險CEO遭槍殺案 被告遭判35年5月徒刑",
+        "link": "https://tw.news.yahoo.com/%E7%BE%8E%E4%BF%9D%E9%9A%AAceo%E9%81%AD%E6%A7%8D%E6%AE%BA%E6%A1%88-%E8%A2%AB%E5%91%8A%E9%81%AD%E5%88%A435%E5%B9%B45%E6%9C%88%E5%BE%92%E5%88%91-104247968.html",
+        "date": "2026-12-20",
         "source": "台灣新聞"
     },
     {
-        "title": "緯來直擊》金融科技展凱基金打造AI生態圈　投資、保險到資產管理全面布局",
-        "link": "https://tw.news.yahoo.com/%E7%B7%AF%E4%BE%86%E7%9B%B4%E6%93%8A-%E9%87%91%E8%9E%8D%E7%A7%91%E6%8A%80%E5%B1%95%E5%87%B1%E5%9F%BA%E9%87%91%E6%89%93%E9%80%A0ai%E7%94%9F%E6%85%8B%E5%9C%88-%E6%8A%95%E8%B3%87-%E4%BF%9D%E9%9A%AA%E5%88%B0%E8%B3%87%E7%94%A2%E7%AE%A1%E7%90%86%E5%85%A8%E9%9D%A2%E5%B8%83%E5%B1%80-080900167.html",
-        "date": "2026-12-19",
+        "title": "單週暴增141起索賠 AI網攻激增逼緊美國保險市場",
+        "link": "https://tw.stock.yahoo.com/news/%E5%96%AE%E9%80%B1%E6%9A%B4%E5%A2%9E141%E8%B5%B7%E7%B4%A2%E8%B3%A0-ai%E7%B6%B2%E6%94%BB%E6%BF%80%E5%A2%9E%E9%80%BC%E7%B7%8A%E7%BE%8E%E5%9C%8B%E4%BF%9D%E9%9A%AA%E5%B8%82%E5%A0%B4-092554945.html",
+        "date": "2026-12-20",
+        "source": "台灣新聞"
+    },
+    {
+        "title": "槍殺保險公司CEO獲美國社會同情　凶手判逾35年稱自己非英雄",
+        "link": "https://tw.news.yahoo.com/%E6%A7%8D%E6%AE%BA%E4%BF%9D%E9%9A%AA%E5%85%AC%E5%8F%B8ceo%E7%8D%B2%E7%BE%8E%E5%9C%8B%E7%A4%BE%E6%9C%83%E5%90%8C%E6%83%85-%E5%87%B6%E6%89%8B%E5%88%A4%E9%80%BE35%E5%B9%B4%E7%A8%B1%E8%87%AA%E5%B7%B1%E9%9D%9E%E8%8B%B1%E9%9B%84-061000547.html",
+        "date": "2026-12-20",
         "source": "台灣新聞"
     },
     {
         "title": "AI上工，保險服務更有人味！富邦人壽打造智慧服務新變革",
         "link": "https://tw.news.yahoo.com/ai%E4%B8%8A%E5%B7%A5%EF%BC%8C%E4%BF%9D%E9%9A%AA%E6%9C%8D%E5%8B%99%E6%9B%B4%E6%9C%89%E4%BA%BA%E5%91%B3%EF%BC%81%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E6%89%93%E9%80%A0%E6%99%BA%E6%85%A7%E6%9C%8D%E5%8B%99%E6%96%B0%E8%AE%8A%E9%9D%A9-102107948.html",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
+        "source": "台灣新聞"
+    },
+    {
+        "title": "軍友保險公司敬軍團歲末年終　慰勞台南地區部隊",
+        "link": "https://tw.news.yahoo.com/%E8%BB%8D%E5%8F%8B%E4%BF%9D%E9%9A%AA%E5%85%AC%E5%8F%B8%E6%95%AC%E8%BB%8D%E5%9C%98%E6%AD%B2%E6%9C%AB%E5%B9%B4%E7%B5%82-%E6%85%B0%E5%8B%9E%E5%8F%B0%E5%8D%97%E5%9C%B0%E5%8D%80%E9%83%A8%E9%9A%8A-144900719.html",
+        "date": "2026-12-20",
         "source": "台灣新聞"
     },
     {
         "title": "買保險不用再簽一堆文件？富邦產險AI刷臉最快3分鐘完成投保",
         "link": "https://tw.news.yahoo.com/%E8%B2%B7%E4%BF%9D%E9%9A%AA%E4%B8%8D%E7%94%A8%E5%86%8D%E7%B0%BD%E4%B8%80%E5%A0%86%E6%96%87%E4%BB%B6%EF%BC%9F%E5%AF%8C%E9%82%A6%E7%94%A2%E9%9A%AAai%E5%88%B7%E8%87%89%E6%9C%80%E5%BF%AB3%E5%88%86%E9%90%98%E5%AE%8C%E6%88%90%E6%8A%95%E4%BF%9D-093243177.html",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
+        "source": "台灣新聞"
+    },
+    {
+        "title": "緯來直擊》金融科技展凱基金打造AI生態圈　投資、保險到資產管理全面布局",
+        "link": "https://tw.news.yahoo.com/%E7%B7%AF%E4%BE%86%E7%9B%B4%E6%93%8A-%E9%87%91%E8%9E%8D%E7%A7%91%E6%8A%80%E5%B1%95%E5%87%B1%E5%9F%BA%E9%87%91%E6%89%93%E9%80%A0ai%E7%94%9F%E6%85%8B%E5%9C%88-%E6%8A%95%E8%B3%87-%E4%BF%9D%E9%9A%AA%E5%88%B0%E8%B3%87%E7%94%A2%E7%AE%A1%E7%90%86%E5%85%A8%E9%9D%A2%E5%B8%83%E5%B1%80-080900167.html",
+        "date": "2026-12-20",
         "source": "台灣新聞"
     },
     {
         "title": "懶人包》一次看2027年元旦勞工新制（最低工資、保險篇）",
         "link": "https://tw.news.yahoo.com/%E6%87%B6%E4%BA%BA%E5%8C%85-%E6%AC%A1%E7%9C%8B2027%E5%B9%B4%E5%85%83%E6%97%A6%E5%8B%9E%E5%B7%A5%E6%96%B0%E5%88%B6-%E6%9C%80%E4%BD%8E%E5%B7%A5%E8%B3%87-%E4%BF%9D%E9%9A%AA%E7%AF%87-103829031.html",
-        "date": "2026-12-19",
-        "source": "台灣新聞"
-    },
-    {
-        "title": "搭乘大眾運輸有保障！ 富邦產險攜手悠遊卡公司推出「安心乘綜合保險」",
-        "link": "https://tw.news.yahoo.com/%E6%90%AD%E4%B9%98%E5%A4%A7%E7%9C%BE%E9%81%8B%E8%BC%B8%E6%9C%89%E4%BF%9D%E9%9A%9C-%E5%AF%8C%E9%82%A6%E7%94%A2%E9%9A%AA%E6%94%9C%E6%89%8B%E6%82%A0%E9%81%8A%E5%8D%A1%E5%85%AC%E5%8F%B8%E6%8E%A8%E5%87%BA-%E5%AE%89%E5%BF%83%E4%B9%98%E7%B6%9C%E5%90%88%E4%BF%9D%E9%9A%AA-031558660.html",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "台灣新聞"
     },
     {
         "title": "104旅軍友保險講座 強化急難慰助知能",
         "link": "https://tw.news.yahoo.com/104%E6%97%85%E8%BB%8D%E5%8F%8B%E4%BF%9D%E9%9A%AA%E8%AC%9B%E5%BA%A7-%E5%BC%B7%E5%8C%96%E6%80%A5%E9%9B%A3%E6%85%B0%E5%8A%A9%E7%9F%A5%E8%83%BD-163200685.html",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "台灣新聞"
     },
     {
-        "title": "AI追價意願降溫加碼降至0%!   經理人策略轉向銀行保險防禦型類股",
-        "link": "https://tw.news.yahoo.com/ai%E8%BF%BD%E5%83%B9%E6%84%8F%E9%A1%98%E9%99%8D%E6%BA%AB%E5%8A%A0%E7%A2%BC%E9%99%8D%E8%87%B30-%E7%B6%93%E7%90%86%E4%BA%BA%E7%AD%96%E7%95%A5%E8%BD%89%E5%90%91%E9%8A%80%E8%A1%8C%E4%BF%9D%E9%9A%AA%E9%98%B2%E7%A6%A6%E5%9E%8B%E9%A1%9E%E8%82%A1-163011928.html",
-        "date": "2026-12-19",
+        "title": "搭乘大眾運輸有保障！ 富邦產險攜手悠遊卡公司推出「安心乘綜合保險」",
+        "link": "https://tw.news.yahoo.com/%E6%90%AD%E4%B9%98%E5%A4%A7%E7%9C%BE%E9%81%8B%E8%BC%B8%E6%9C%89%E4%BF%9D%E9%9A%9C-%E5%AF%8C%E9%82%A6%E7%94%A2%E9%9A%AA%E6%94%9C%E6%89%8B%E6%82%A0%E9%81%8A%E5%8D%A1%E5%85%AC%E5%8F%B8%E6%8E%A8%E5%87%BA-%E5%AE%89%E5%BF%83%E4%B9%98%E7%B6%9C%E5%90%88%E4%BF%9D%E9%9A%AA-031558660.html",
+        "date": "2026-12-20",
         "source": "台灣新聞"
-    },
-    {
-        "title": "航空保險理賠激增 美國航空公司續約保費飆漲逾50%",
-        "link": "https://tw.stock.yahoo.com/news/%E8%88%AA%E7%A9%BA%E4%BF%9D%E9%9A%AA%E7%90%86%E8%B3%A0%E6%BF%80%E5%A2%9E-%E7%BE%8E%E5%9C%8B%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E7%BA%8C%E7%B4%84%E4%BF%9D%E8%B2%BB%E9%A3%86%E6%BC%B2%E9%80%BE50-160420383.html",
-        "date": "2026-12-19",
-        "source": "台灣新聞"
-    },
-    {
-        "title": "行政書士に有罪 保険会社との交渉「法律事務」と認定 福岡地裁",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjOTFJTXZreXczaHNMaHA3Q1VQYlI3SThlTnU0Vmk5c2EwbnpZUUFDTzRROU9ZWmpUckk5dTFRT1dvV1UweEo1d1dJY3g4SHhRQlBXOEdhNm0zd2k1QW9wT2YzMWNGdUJV?oc=5",
-        "date": "2026-12-19",
-        "source": "毎日新聞"
-    },
-    {
-        "title": "マンジョーネ被告に拘禁35年以上の量刑 米保険会社CEO殺害（BBC News）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Vd3NEaV90c3c1WGRVZDl3Y0JmUjk0UUw5cU1EbW1lOXFlSFlUdXY5NUh4ajM3SlRYTkZ4NnpPZlVyQU9RS2xSOGZPeEdRN3pfU0pBUmtQS3BUR3k2NTROUXhqNm1WMUFxaXRMMkNXblVCRWdya2ItSVBrVF95RWc?oc=5",
-        "date": "2026-12-19",
-        "source": "Yahoo!ニュース"
-    },
-    {
-        "title": "「2億円の保険、どうなるんだ…」年商3億円・飲食業を営む42歳社長、ステージ1のがん発覚。保険担当者から告げられた〈衝撃の事実〉【FPが解説】（THE GOLD ONLINE（ゴールドオンライン））",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOangyZnk0TmpHTG5veUVTTWNPblFaSUxhaVVsODFNQlpid2tUS01YRFI1RmRLcmFCWDdMbTQ2ZHpYel9mMDBMOXlBeWF6MzczOWJvdXdiVmY1UFZlQkNDUnJ3WnYxNXVWRG1DSmNfSmRDdmttTmsycTBHTHRVbEl3aE5fTjVWbnY4?oc=5",
-        "date": "2026-12-19",
-        "source": "Yahoo!ニュース"
-    },
-    {
-        "title": "【ドジャース】大谷翔平の日本でのプレーに〝保険の壁〟 米重鎮記者「契約を危険にさらす」（東スポWEB）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UTTU0WGp2MFY2Yi0tUm1DNEF2R1pyRFJoRThibFM1T2xZZzkxLVh1Y3dpU2NjVXlwU01udTRoNl9mMm5uVGFFZFcySUtRMjhTdGFtV0FDUHkyazBOX0RJRmFabF9PUDhTbmNxYUIyZWM0d3MwZWlDdFljQklWZ3M?oc=5",
-        "date": "2026-12-19",
-        "source": "Yahoo!ニュース"
-    },
-    {
-        "title": "米医療保険大手CEO殺害、マンジオーニ被告に禁錮35年 遺族は失望表明（CNN.co.jp）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82ZHRIY04tWHE0bjM4STRDcVNXcU50VUE2ekhNbG5IYlFZNDZDYm93TUk1QjZxVWVmejVMaFhhMXQxUjRjT1AzWHJhamNrWFhNVHNIR3REeE0xVVYwcWVaOEFnSVd5dEQtMkZGWTJreDUwQ0syTDNSYkZCcDBVVEU?oc=5",
-        "date": "2026-12-19",
-        "source": "Yahoo!ニュース"
-    },
-    {
-        "title": "【ランキング】都道府県「年金受取額」1～47位〈令和7年度 厚生年金保険・国民年金事業の概況〉｜資産形成ゴールドオンライン",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Iamw4TFdxbDl3YkFXbWFaNEV1UXFrbWdHa2xQaHpid01VdnVUeDlNWkJMekxLOVB3M1JVeUlWek9nYUZVdGxOOEQybFd0dG55dmc?oc=5",
-        "date": "2026-12-19",
-        "source": "ゴールドオンライン"
-    },
-    {
-        "title": "国民健康保険料の年金天引き、受給額ごとに2か月でいくら？京都市の例を一覧表でチェック（LIMO）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DTXM5LUNWa0ZQaXBZdzBVOHI1R19CbmNGTEVEcllXTGpPOVlRNm9hd1lyWW81ZUFUZXFRS2NxeTFpZnBTaGtMUUhMZzdRNWlnbVk3XzhEdERkYlZEQUlybXJDYklfYlhFTFFjZEl1RnF3NEEtX1JhUlRrUVZfTUE?oc=5",
-        "date": "2026-12-19",
-        "source": "Yahoo!ニュース"
-    },
-    {
-        "title": "ニューヨーク医療保険大手CEO射殺事件 28歳男に禁錮35年5カ月 検察側は終身刑求刑も 一部で犯行称賛の声",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tY0ZkelZ2VEhLN0tTMmpYVUhiMU94S1pLYUZzZHZQTTlwT09QZFIzdFVvMFJvX01jTWxleHRuMXBrODl4Vmc3bmtqVkp4Z0U0bUZLZ3dZWlZNeFVxd0JnTHBhYUdTd0lRNkNuRzNhdHRaQXlTWmpzcjFjMVNVM3M?oc=5",
-        "date": "2026-12-19",
-        "source": "Yahoo!ニュース"
-    },
-    {
-        "title": "付きまといで男に禁錮35年 米保険会社CEO射殺事件（時事通信）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuRkNPOUxCVVFDNzN2UGNWQXVmSVBxZzU4R29SM290M3M0SmUySEVuVXBoZVpmSXVGaTNxSDlsekZOMDNpYi1pZUNGeHhlZktfZ1IzaWs4cU12eW9yWjhTZUNTSnV0cmdYU2c4RjFocWZVckM0dVpJSVFfNjJpS1U?oc=5",
-        "date": "2026-12-19",
-        "source": "Yahoo!ニュース"
-    },
-    {
-        "title": "【障害年金1級・2級の受給者】国民年金保険料の法定免除、障害者控除や手帳との関係を確認（LIMO）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBic1V0T2gxLTRjTFdicUNxNXloaG1GWW9jM3UyeVZNNl9HNDFOVTJOZkhiRWpUN3dSWFNDZjJucVlwSDExUG05SWIyOHlOdnN5bmJiSjlNOE9xemxKRUpPRzVXSm9UNVJtbUpUamJMQUNQRjlmYnMtN3RjNFl6WFU?oc=5",
-        "date": "2026-12-19",
-        "source": "Yahoo!ニュース"
-    },
-    {
-        "title": "大手生保が28年ぶりに解禁する「変額保険」の罠。手数料の二重取りと元本割れリスクを荻原博子さんが徹底解説（女性自身）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GVEJMWG9yZHhNLU5EUGRCV0cyRnJxRWp4Y0x1RmZtZVRCTHU3SW1zYlZzdzlBcFcxeTdYWTNDM2YwRl91S1BKYkdlTF9EZDNWaEo4Qnc2UUljdFZzMVZaWUhlVEo3Z2J6OTR1VE14SHdFT0E4dnVWb1dUbUM5dEE?oc=5",
-        "date": "2026-12-19",
-        "source": "Yahoo!ニュース"
-    },
-    {
-        "title": "《生命保険加入・収益不動産保有》節税のつもりが「骨折り損」に？…相続税対策が割に合わない資産額とは【経済評論家が解説】",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KTXFFYUpzaDVnMlp5TnVwVkZCYXdpVnZ0VkJlczVTV1FfekhYR24xVG1xN0p1V1ZaZ2ZTM0o3cENmQkRab2luVnV5T25FZVBvTUlqX3M4SjV2ZTliZXp6RzJGVktnRFJoNFN1N05xSFlzc2tSZGNrVTFPdVZYY1E?oc=5",
-        "date": "2026-12-19",
-        "source": "Yahoo!ニュース"
     }
 ]
