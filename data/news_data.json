@@ -1,116 +1,110 @@
 [
     {
-        "title": "政策補強 中研院調查：民眾支持開辦全民長照保險",
-        "link": "https://tw.stock.yahoo.com/news/%E6%94%BF%E7%AD%96%E8%A3%9C%E5%BC%B7-%E4%B8%AD%E7%A0%94%E9%99%A2%E8%AA%BF%E6%9F%A5-%E6%B0%91%E7%9C%BE%E6%94%AF%E6%8C%81%E9%96%8B%E8%BE%A6%E5%85%A8%E6%B0%91%E9%95%B7%E7%85%A7%E4%BF%9D%E9%9A%AA-045830496.html",
-        "date": "2026-12-30",
+        "title": "4大保險新制元旦上路　保單貸款最高借10萬",
+        "link": "https://tw.news.yahoo.com/4%E5%A4%A7%E4%BF%9D%E9%9A%AA%E6%96%B0%E5%88%B6%E5%85%83%E6%97%A6%E4%B8%8A%E8%B7%AF-%E4%BF%9D%E5%96%AE%E8%B2%B8%E6%AC%BE%E6%9C%80%E9%AB%98%E5%80%9F10%E8%90%AC-192307236.html",
+        "date": "2026-12-31",
         "source": "台灣新聞"
     },
     {
-        "title": "台灣攝護腺癌發現晚歐美10歲！   醫曝最保險「篩檢做法」",
-        "link": "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E6%94%9D%E8%AD%B7%E8%85%BA%E7%99%8C%E7%99%BC%E7%8F%BE%E6%99%9A%E6%AD%90%E7%BE%8E10%E6%AD%B2-%E9%86%AB%E6%9B%9D%E6%9C%80%E4%BF%9D%E9%9A%AA-%E7%AF%A9%E6%AA%A2%E5%81%9A%E6%B3%95-033915994.html",
-        "date": "2026-12-30",
+        "title": "從中國＋1到臺灣＋1！　合庫首席經濟學家徐千婷：赴海外設廠是「門票兼保險」、台灣真正缺的不是錢",
+        "link": "https://tw.news.yahoo.com/%E5%BE%9E%E4%B8%AD%E5%9C%8B-1%E5%88%B0%E8%87%BA%E7%81%A3-1-%E5%90%88%E5%BA%AB%E9%A6%96%E5%B8%AD%E7%B6%93%E6%BF%9F%E5%AD%B8%E5%AE%B6%E5%BE%90%E5%8D%83%E5%A9%B7-%E8%B5%B4%E6%B5%B7%E5%A4%96%E8%A8%AD%E5%BB%A0%E6%98%AF-080722012.html",
+        "date": "2026-12-31",
         "source": "台灣新聞"
     },
     {
         "title": "116年1期水稻收入保險開始銷售 請農友把握時間踴躍投保",
         "link": "https://tw.news.yahoo.com/116%E5%B9%B41%E6%9C%9F%E6%B0%B4%E7%A8%BB%E6%94%B6%E5%85%A5%E4%BF%9D%E9%9A%AA%E9%96%8B%E5%A7%8B%E9%8A%B7%E5%94%AE-%E8%AB%8B%E8%BE%B2%E5%8F%8B%E6%8A%8A%E6%8F%A1%E6%99%82%E9%96%93%E8%B8%B4%E8%BA%8D%E6%8A%95%E4%BF%9D-041804983.html",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
+        "source": "台灣新聞"
+    },
+    {
+        "title": "政策補強 中研院調查：民眾支持開辦全民長照保險",
+        "link": "https://tw.stock.yahoo.com/news/%E6%94%BF%E7%AD%96%E8%A3%9C%E5%BC%B7-%E4%B8%AD%E7%A0%94%E9%99%A2%E8%AA%BF%E6%9F%A5-%E6%B0%91%E7%9C%BE%E6%94%AF%E6%8C%81%E9%96%8B%E8%BE%A6%E5%85%A8%E6%B0%91%E9%95%B7%E7%85%A7%E4%BF%9D%E9%9A%AA-045830496.html",
+        "date": "2026-12-31",
+        "source": "台灣新聞"
+    },
+    {
+        "title": "台灣攝護腺癌發現晚歐美10歲！   醫曝最保險「篩檢做法」",
+        "link": "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E6%94%9D%E8%AD%B7%E8%85%BA%E7%99%8C%E7%99%BC%E7%8F%BE%E6%99%9A%E6%AD%90%E7%BE%8E10%E6%AD%B2-%E9%86%AB%E6%9B%9D%E6%9C%80%E4%BF%9D%E9%9A%AA-%E7%AF%A9%E6%AA%A2%E5%81%9A%E6%B3%95-033915994.html",
+        "date": "2026-12-31",
         "source": "台灣新聞"
     },
     {
         "title": "國壽1月29日提前給付14億滿期金、生存保險金　過年保費彈性延期",
         "link": "https://tw.news.yahoo.com/%E5%9C%8B%E5%A3%BD1%E6%9C%8829%E6%97%A5%E6%8F%90%E5%89%8D%E7%B5%A6%E4%BB%9814%E5%84%84%E6%BB%BF%E6%9C%9F%E9%87%91-%E7%94%9F%E5%AD%98%E4%BF%9D%E9%9A%AA%E9%87%91-%E9%81%8E%E5%B9%B4%E4%BF%9D%E8%B2%BB%E5%BD%88%E6%80%A7%E5%BB%B6%E6%9C%9F-091345219.html",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "source": "台灣新聞"
     },
     {
         "title": "AI巨頭違約保險成本創高　甲骨文CDS首破420點",
-        "link": "https://tw.news.yahoo.com/ai%E5%B7%A8%E9%A0%AD%E9%81%95%E7%B4%84%E4%BF%9D%E9%9A%AA%E6%88%90%E6%9C%AC%E5%89%B5%E9%AB%98-%E7%94%B2%E9%AA%A8%E6%96%87cds%E9%A6%96%E7%A0%B4420%E9%BB%9E-213050201.html",
-        "date": "2026-12-30",
+        "link": "https://tw.news.yahoo.com/ai%E5%B7%A8%E9%A0%AD%E9%81%95%E7%B4%84%E4%BF%9D%E9%9A%AA%E6%88%90%E6%9C%AC%E5%89%B5%E9%AB%98-%E7%94%B2%E9%AA%A8%E6%96%87cds%E9%A6%96%E7%A0%B4420%E9%BB%9E-213028550.html",
+        "date": "2026-12-31",
         "source": "台灣新聞"
     },
     {
-        "title": "筆電摔壞找朋友代報保險？在法國恐涉詐欺面臨5年監禁",
-        "link": "https://tw.news.yahoo.com/%E7%AD%86%E9%9B%BB%E6%91%94%E5%A3%9E%E6%89%BE%E6%9C%8B%E5%8F%8B%E4%BB%A3%E5%A0%B1%E4%BF%9D%E9%9A%AA-%E5%9C%A8%E6%B3%95%E5%9C%8B%E6%81%90%E6%B6%89%E8%A9%90%E6%AC%BA%E9%9D%A2%E8%87%A85%E5%B9%B4%E7%9B%A3%E7%A6%81-050026370.html",
-        "date": "2026-12-30",
-        "source": "台灣新聞"
-    },
-    {
-        "title": "確診口腔癌年花150萬藥費，有保險也快被拖垮…健保放寬給付：不必在「花光積蓄」與「中斷治療」間抉擇",
-        "link": "https://tw.news.yahoo.com/%E7%A2%BA%E8%A8%BA%E5%8F%A3%E8%85%94%E7%99%8C%E5%B9%B4%E8%8A%B1150%E8%90%AC%E8%97%A5%E8%B2%BB-%E6%9C%89%E4%BF%9D%E9%9A%AA%E4%B9%9F%E5%BF%AB%E8%A2%AB%E6%8B%96%E5%9E%AE-%E5%81%A5%E4%BF%9D%E6%94%BE%E5%AF%AC%E7%B5%A6%E4%BB%98-%E4%B8%8D%E5%BF%85%E5%9C%A8-%E8%8A%B1%E5%85%89%E7%A9%8D%E8%93%84-060001814.html",
-        "date": "2026-12-30",
-        "source": "台灣新聞"
-    },
-    {
-        "title": "地下アイドル・きららさん（49）現在は社会保険に加入し「より安定した」 人生に悩む人へのアドバイスも（めざましmedia）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54MEQ5ZmNUbnNUTnFscUJMYklCamFLRU8xT3VhTUhEMDNFUzhkcEI2dlFsQXNjYi1zMy0wOUJDbERTUE54azJobm82ZWMyZkV3SVB0R3NPeGE1Z3VkZWtGM1YweWNLaXQzdDEyYTE3eExrRFBrbUEtTDF4ckJBMnc?oc=5",
-        "date": "2026-12-30",
+        "title": "保険会社の平均年収、第一生命が517万円なのはなぜ？首位のソニー生命は約1107万円、営業職員と内務職員で2倍以上違う会社も（LIMO）",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wZVhya3d3YVpka0gtQUo5SFVZQ0hpWVF5RkZFVU9jWExaQmY5akNVT05wWXVWaEluV3BqZHJwSXZ1WEVIZ00tV2g2MkdTVEZTX2FkZktKYlNFRkdMckRQdjFNalhveE9mMnVxTTZLOWVyS3pYRzBsYnBaVi1nTFk?oc=5",
+        "date": "2026-12-31",
         "source": "Yahoo!ニュース"
     },
     {
-        "title": "マイナポータル、1月4日朝まで全機能停止 マイナ保険証は利用可能（CNET Japan）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHbDg5Q3hnVEdxWEMydVNLYV9ycGZ3V25IclZXN3Q1UFlKelVhTjN1eDJGUDllY19KdGxLMW9NUUk1VUEzanYwU3FYU001TmJXaUVEU2RiLXcyM2FjeDRlcDhjbG43QVlYX01nd2hUN0E0Z1ZHOXFXOEpSdTZHYk0?oc=5",
-        "date": "2026-12-30",
+        "title": "【2026年の雇用保険を振り返る】保険料率は1.35％に引き下げ！失業手当の上限額アップ、週10時間への適用拡大も（LIMO）",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56aUU0SVhRM0RaT1cyY3VudkwyM29rUkF1bzc2alc0WldiZnB2WUQ3dlhBYjFVWTBpZzJiLTUzTHczYVo3bXMtWVJmRUFDYnptU0NFbC16dzNFNTFVMTJGTFVVTm10bHRyTkxkZldZOHNGRGc2bkk2TzFkUnk2SFk?oc=5",
+        "date": "2026-12-31",
         "source": "Yahoo!ニュース"
     },
     {
-        "title": "第一生命・隅野社長に聞く2027年の生命保険業界、不祥事対応で各社の“真剣度”が問われる…29年の「標準利率引き上げ」も視野",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpRHdWYUVFTG9WeDFzRDY0c3RJT1Z0MzJvWG5yUWVaWVRnSnY3ajZncXktNFROaXN2aDd6WHpDYXRsdzVqZU5pUHBGajI?oc=5",
-        "date": "2026-12-30",
-        "source": "ダイヤモンド・オンライン"
-    },
-    {
-        "title": "三井住友海上とあいおいニッセイ同和損保、採用候補者の情報が最大2万2888件漏えい（ビジネス＋IT）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UVzh1bDZET2ZUT3dfamh2RWRLeTJUTUVOU095WVhFZ2x1cGMyZTlNU3VzWllpVURjNDZQM3B4bzRCeVB2cXZXNmhoYXdEYnJ1ejJfN1Y0bEg0cC1fb1lpZVhQcWNicWN0Nk90d1pDekNlajVMQUpmN05WbndKdFk?oc=5",
-        "date": "2026-12-30",
+        "title": "介護保険料は2027年4月に見直し、年金の天引きは8月まで原則2月と同じ額。月300円上がると10月からいくら増える？（LIMO）",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aa08zMkYwaGdwVFF5T1NuU1JVOUVtOGw4Wm9YRU1JYXJjLUZnV2ZtZ2ZESXU4Zm1fcXNZZXhEaTBSQlhtYlFkOGNYY1dFMV9mc2hXd3pLdFVDNUwzV21JOG16LWtUcnhGTUExeWhOYnpjNDY2MGFJbHIxUldjRTg?oc=5",
+        "date": "2026-12-31",
         "source": "Yahoo!ニュース"
     },
     {
-        "title": "損保2社でキャリア採用候補者の個人情報漏洩 在職企業・年収・学歴も流出 委託先が不正アクセス受ける",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80ME91VXFsa3dNUG1yaGRQeDhQYUJjem0yLXB3blU4ekZNRWZxbzJXWmxVcm4ydXBSOE9uVUhhS1dDT2F6NTVoMEg0WnRLUl93N1F1aG0zb3l6RzRoQnN4M2ZVTHhBWWFlMy1MWmR0cmQwdlBkY1BqVHEtYWlhbTg?oc=5",
-        "date": "2026-12-30",
+        "title": "【これからの介護保険料】65歳以上の保険料は「13段階」を細分化へ！2028年度の特別減額や金融所得の扱いも解説（LIMO）",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzZ0ZFVWZmxESHJ5a3hPbFNPUUx4aU5reVd6N09reDBOUXBrTGRIbEYzVDhSZl9GTmNIWWw1T2ZwSW12Qkh1ODkxbWNyRnNlOTBjZGdvdVB0YmF6NTN3R2otbUowQzZ0QmVZelpHa1dYS1dLVzJscGE2UmZOTFRRLWcxNkhFOWxZ?oc=5",
+        "date": "2026-12-31",
+        "source": "Yahoo!ニュース"
+    },
+    {
+        "title": "埼玉県社会保険労務士会 ノベルティセット",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWV0gyTEdPM3BxUEg0dXo1ZktpLWZ3ODhSMXNzYnI4dFlPN3plNTdPeHZENzBhOU1kN1lWUjhTdmY2cUxlZHFnQzBKNE5lT3lHUXN6WlpuTlk3NGVvbEc3YW9n?oc=5",
+        "date": "2026-12-31",
+        "source": "Yahoo!フリマ"
+    },
+    {
+        "title": "マイナポータル、1月4日朝まで全機能停止 マイナ保険証は利用可能",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuQ2xNeHQ5Q2dWOG9Wd3lQR1VxMkR4NGwwUkR5bWdWdzNkVWpFWmNtSmExYmNWZkNEYzNzMFBVRHZEUDFTMHRUU09FcjdkbThOTEE?oc=5",
+        "date": "2026-12-31",
+        "source": "CNET Japan"
+    },
+    {
+        "title": "国民健康保険料の軽減は4月1日の世帯で判定。年金年150万円の親が、世帯主で年収400万円の子と同居すると、保険料は年いくら増える？（LIMO）",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGJpOWc4MElRRWNDdVFqU0prS2JpOGtFYTJvRzNkd0locDAxVDlxellmRjY3NndVVTQ1WFdDRFRLckFJRnM5TlZ1TlBRNXJmd3lSQ2RQRTBPU2tDTU81R2hiX2VINU1QY0NEU19zaUtKR0xQS1B3bk9hV0ZhM3hsRFRSM3BKQlFz?oc=5",
+        "date": "2026-12-31",
+        "source": "Yahoo!ニュース"
+    },
+    {
+        "title": "75歳以上の医療保険料に「株の配当」も反映へ。配当50万円なら負担はいくら増える？NISAは対象外（LIMO）",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BaDVYeWh2MzNYZW0yYnRmelBEY0pWVWp6N2V0NXN0TDJhUlE5cGFMalM2WExiU0ZxXzZLYmpYSEJwbEVndmJHd1o1OXhUR09uVkotVERGNkxlU0o1RGwxdTF2dzU4TUdTWUVYbzJPMkc2S1JrdGFXS2phOGRZV0k?oc=5",
+        "date": "2026-12-31",
         "source": "Yahoo!ニュース"
     },
     {
         "title": "あと約60日後に1042品目の薬が一部保険除外となり、追加料金が徴収されます。 花粉症、アレルギー鼻炎、結膜炎もリウマチ患者も配慮されません。 保険料軽減効果は国民１人年400円に過ぎません。実施中止・延期を求めます。 対象薬剤の検索サイト https://t.co/yx6IHYZH",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCZnBOaWFuaUFsWVBkM1Z3VjhCZEItRVBSNjdvMkw0U2pobm1Kc2hyMlhuVDJaYnhRX2tPN3RjeGRad1BMX0RiZ1dENUp1M2txeDZpWmk4aWkwM0g0eEE?oc=5",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "source": "X"
     },
     {
-        "title": "変額保険販売資格試験 ワークブック 令和8年度 セールス手帖社保険FPS研究所",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uOTRQdWt4eXNJUmJXcFRKYmM3Qk11QzdNZy10ZFpHQmZob1RIN1F0TFp2Sl9LR3VnNDlPRXhRTlVnTlNEblpNcVBHYndFYVZYNzhrbVMzdkNLbFlKQ0lUYW13?oc=5",
-        "date": "2026-12-30",
-        "source": "Yahoo!フリマ"
+        "title": "アングル：ＡＩリスク、保険業界の試練に 補償と責任の判断難しく",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nZVdOM1BvMkg2aW5ObmZtSDM0cXRhYnV2RjQ4bVNjNE1Eczl1YTRRRVlXZ0E1SjRsaXZkUmJEZ3NfVlFPVHIxYnNaTm16LWJzWTFrUDlpd3N2UQ?oc=5",
+        "date": "2026-12-31",
+        "source": "ニューズウィーク日本版"
     },
     {
-        "title": "保険に入れない 就職できない…「じゃあ私がつくろう」小児がん患者の“その先”をつくった母親の14年（ＢＳＮ新潟放送）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56c1QwekFMN3FjUTNCMWIyQ2ZnWi12eDdJMUhzOTllX1J6TzdUWDUxQnZMVWdqTlpweEZPUVdMRE1fNjVWbXVOTFFnQ0x4c3N5REc0cDRsSUdwdDBDUno2Y1J5MVZNLWVBLWkxcDNiRXFBSDhDNU1SaHo0ZzRBZW8?oc=5",
-        "date": "2026-12-30",
-        "source": "Yahoo!ニュース"
-    },
-    {
-        "title": "真鍮製 自賠責 保険 プレート 車検 保険 カスタム 金色 ゴールド",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoeFByVHF1R1lqU1BHeDZoNzFDbnM4Y01oN2NlRFZ3NGUyWlN5UEMtVmxTSFZuYzhjM0I2eFJNUjNmUkZXV2JoM0ZOaG5vSXVQS2JIVlNicGVuaHpzcnZ3VThKSQ?oc=5",
-        "date": "2026-12-30",
-        "source": "Yahoo!フリマ"
-    },
-    {
-        "title": "預金保険で守られるのは1人1金融機関で「元本1000万円」と破綻日までの利息等「対象となる預金等・対象とならない預金等」の一覧（LIMO）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Tb3JkMHl1dHhUYXlDWkJteWNST2Q4YWxuYWcwTHI2U05LbTVBYlM3YVhJM1F4T1ZPcTVCbTZGM3pfQTUtMVZiRnJUMzZaUTNZWHVqMjFCa1N2cWlwSm12anltVVpWaFpITS1Lckd1cFU3d0t5Zl8tRzgxYVhzWDQ?oc=5",
-        "date": "2026-12-30",
-        "source": "Yahoo!ニュース"
-    },
-    {
-        "title": "【年金が月20万円のおひとりさま】税金と保険料を引くと、65〜74歳の手取りは月いくら？（LIMO）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82MnVQdDlJbHlTQ2RPQVRmWHlVaTNOcHlrUHJYUkxyQzFsVEhNOXcyQXFKR0Zab3VQdi1oMnNNWmNWVlJ5WFJYVHdsd2lDS2tsb2tlR2JGN0lVcnYyUmZYc0pNOTllaGxobEotNm5maWJ5M2g4TmRqSUNnVktfdk0?oc=5",
-        "date": "2026-12-30",
-        "source": "Yahoo!ニュース"
-    },
-    {
-        "title": "65歳や75歳になってすぐは、保険料が年金から天引きされないことも。滞納が続いた人の年金は、実際にいくら差し押さえの対象になった？（LIMO）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XenJPNU1RZTl2RkdWbEtaalhLdGpWU205Ykp2d0dsRU84R1hQbGpfREd4Mk96aGY5RVFPaTV5a1dGOWxfLW1BRnBvdzU5MmJPU2dVTy1ZQWJ6YmhheTRNVVhiUEc5QkE1SldrV1B3N01zdW1CUkt5WUQxWXdNdUE?oc=5",
-        "date": "2026-12-30",
-        "source": "Yahoo!ニュース"
+        "title": "【27年の生命保険トップ人事予測】住友生命・高田社長は続投観測、次期社長の本命は？アフラックは生え抜きの森本新社長が始動、レイク会長は最高顧問へ",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WSzVod2Q3eC1VeXBHZ1VyRGxSNF9teUstMk45R200TmstZTV2d2pvQ3BWOU1Ea0swUTlGVmNrOG50NGNiSE1pdTZBTVQ?oc=5",
+        "date": "2026-12-31",
+        "source": "ダイヤモンド・オンライン"
     }
 ]
